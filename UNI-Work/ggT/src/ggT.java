@@ -1,7 +1,8 @@
 // calculate ggt 
+//
 // Beispiel: ggT von 48 und 18
-//1. \(48 : 18 = 2 \text{ Rest } \mathbf{12}\)
-//2. \(18 : 12 = 1 \text{ Rest } \mathbf{6}\)
+//1. 48 : 18 = 2 Rest 12
+//2. 18 : 12 = 1 Rest 6
 //3. 12 : 6 = 2 Rest 0
 
 public class ggT{
